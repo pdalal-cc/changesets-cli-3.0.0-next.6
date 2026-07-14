@@ -1,0 +1,22 @@
+{
+  "name": "@changesets/logger",
+  "version": "1.0.0-next.3",
+  "description": "Console log alias",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/changesets/changesets.git",
+    "directory": "packages/logger"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./package.json": "./package.json"
+  },
+  "devDependencies": {
+    "@changesets/color": "workspace:^"
+  },
+  "engines": {
+    "node": "^22.11 || ^24 || >=26"
+  }
+}

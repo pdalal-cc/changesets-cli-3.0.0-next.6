@@ -1,0 +1,28 @@
+{
+  "name": "@changesets/write",
+  "version": "1.0.0-next.5",
+  "description": "Writes a changeset to a file",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/changesets/changesets.git",
+    "directory": "packages/write"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./package.json": "./package.json"
+  },
+  "dependencies": {
+    "@changesets/format": "^0.1.0",
+    "@changesets/types": "workspace:^",
+    "human-id": "^4.2.0"
+  },
+  "devDependencies": {
+    "@changesets/parse": "workspace:*",
+    "@changesets/test-utils": "workspace:*"
+  },
+  "engines": {
+    "node": "^22.11 || ^24 || >=26"
+  }
+}

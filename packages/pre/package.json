@@ -1,0 +1,27 @@
+{
+  "name": "@changesets/pre",
+  "version": "3.0.0-next.5",
+  "description": "Utils to make a Changesets repo enter and exit pre mode",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/changesets/changesets.git",
+    "directory": "packages/pre"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./package.json": "./package.json"
+  },
+  "dependencies": {
+    "@changesets/errors": "workspace:^",
+    "@changesets/types": "workspace:^",
+    "@manypkg/get-packages": "^3.1.0"
+  },
+  "devDependencies": {
+    "@changesets/test-utils": "workspace:*"
+  },
+  "engines": {
+    "node": "^22.11 || ^24 || >=26"
+  }
+}
