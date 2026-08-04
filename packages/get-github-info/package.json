@@ -17,8 +17,8 @@
     "dataloader": "^2.2.3"
   },
   "devDependencies": {
-    "nock": "^14.0.15",
-    "oxfmt": "^0.54.0"
+    "nock": "^14.0.16",
+    "oxfmt": "^0.61.0"
   },
   "engines": {
     "node": "^22.11 || ^24 || >=26"
